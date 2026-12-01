@@ -202,11 +202,14 @@ Common issues:
 - MCP SDK 2.3.0
 - ARTEX 0.3.15-failsafe.3
 
+## Verified Testing
+
+- Independent Kali VM testing completed successfully.
+- Automatic service startup at user login is enabled and verified.
+- Service ownership protection has been tested successfully.
+
 ## Known Limitations
 
-- Independent Kali VM testing remains pending.
-- Automatic service startup at login is not configured.
-- Negative service ownership testing remains pending.
 - Authentication uses HTTP within the isolated lab.
 - Version 1.0.0 exposes a diagnostic MCP tool only.
 - Installation requires an existing ARTEX deployment.

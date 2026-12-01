@@ -235,7 +235,7 @@ WantedBy=default.target
     )
 
     subprocess.run(
-        ["systemctl", "--user", "start",
+        ["systemctl", "--user", "enable", "--now",
          "syberoffense-mcp.service"],
         check=True
     )
